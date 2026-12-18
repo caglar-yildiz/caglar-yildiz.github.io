@@ -1,0 +1,7 @@
+body { margin: 0; background: #141010; color: #f2ece4; font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+h1 { font-size: 30px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 32px 0 8px; }
+a { color: #f2ece4; }
+.soluk { color: #a89c92; }
+footer { margin-top: 48px; color: #a89c92; font-size: 14px; }
