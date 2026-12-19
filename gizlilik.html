@@ -9,11 +9,11 @@
 <body>
 <main>
   <h1>Gizlilik politikası</h1>
-  <p class="soluk">KETA Panel · Son güncelleme: 18 Aralık 2026</p>
+  <p class="soluk">KETA Panel · Son güncelleme: 19 Aralık 2026</p>
 
   <p>
     KETA Panel, KETA AKADEMİ, MEMO Everything ve BENG'in kendi videolarını kendi Instagram hesaplarında ve
-    YouTube kanallarında yayınlamak için kullandığı iç araçtır. Yalnızca marka sahibinin izin verdiği
+    YouTube kanallarında yayınlamak ve kendilerine gelen mesajlara cevap vermek için kullandığı iç araçtır. Yalnızca marka sahibinin izin verdiği
     kişiler kullanır.
   </p>
 
@@ -25,15 +25,23 @@
       kanala video yüklemek ve kanalın adını göstermek için kullanılır (<code>youtube.upload</code>,
       <code>youtube.readonly</code>). Anahtar şifrelenerek saklanır.</li>
     <li><strong>Instagram:</strong> Meta'nın verdiği jeton yalnızca markanın kendi hesabında Reels
-      yayınlamak ve hesap adını göstermek için kullanılır. Jeton şifrelenerek saklanır.</li>
+      yayınlamak, hesap adını ve bu Reels'lerin izlenme rakamlarını göstermek, aşağıdaki mesajlara cevap vermek için
+      kullanılır. Jeton şifrelenerek saklanır.</li>
+    <li><strong>Markaya yazdığın mesajlar:</strong> Instagram ya da WhatsApp'tan markalara mesaj attığında ya da
+      gönderilerine yorum yaptığında; mesajın, görünen adın, platformun sana verdiği kimlik (WhatsApp'ta telefon
+      numaran) ve varsa geldiğin reklam, sana cevap verebilmek için kullanılır. İlk cevabı bir yapay zekâ asistanı
+      yazabilir; kendini öyle tanıtır ve istediğinde seni marka sahibine aktarır. Görüşmek istersen adını ve telefon
+      numaranı sorabilir; vermek zorunda değilsin, verirsen yalnızca marka sahibinin sana dönmesi için kullanılır. Konuşmalar şifreli tutulur ve en geç
+      90 gün içinde kendiliğinden silinir.</li>
     <li><strong>Videolar ve gönderi metinleri:</strong> markaların kendi içerikleridir; yayından önce
       önizleme için Vercel Blob'da tutulur.</li>
   </ul>
 
   <h2>Paylaşım</h2>
   <p>
-    Bilgiler satılmaz, reklam için kullanılmaz ve üçüncü taraflarla paylaşılmaz. Veriler yalnızca yayın için
-    gereken hizmetlere (Google/YouTube, Meta/Instagram) ve panelin çalıştığı altyapıya (Vercel, GitHub) gider.
+    Bilgiler satılmaz, reklam için kullanılmaz ve üçüncü taraflarla paylaşılmaz. Veriler yalnızca bu işler için
+    gereken hizmetlere (Google/YouTube, Meta/Instagram/WhatsApp, cevap yazan yapay zekâ için Anthropic, marka sahibine
+    bildirim için Telegram) ve panelin çalıştığı altyapıya (Vercel, GitHub, Upstash) gider.
     Google API'lerinden alınan bilgilerin kullanımı Google API Services User Data Policy'ye, Limited Use
     şartları dahil, uygundur.
   </p>
@@ -44,6 +52,9 @@
     <a href="https://myaccount.google.com/permissions">Google hesap izinlerinden</a> ya da Meta iş ayarlarından
     geri alabilirsin.
   </p>
+  <p>
+    Markaya yazdığın mesajların kaydının daha önce silinmesini istersen aynı konuşmadan "kaydımı silin" yazman yeterli.
+  </p>
 
   <h2>İletişim</h2>
   <p>Sorular için: <a href="https://ketalearn.cloud">ketalearn.cloud</a></p>
@@ -52,7 +63,11 @@
   <p>
     KETA Panel is an internal publishing tool. It uses your Google email only to check that you may sign in,
     and YouTube / Instagram tokens only to upload the brand's own videos to the brand's own channels and
-    accounts and to show their names. Tokens are stored encrypted, data is never sold or shared, and access can
+    accounts and to show their names and view counts. If you message or comment to one of the brands on Instagram or
+    WhatsApp, your message, display name and platform id are used to answer you; the first reply may be written by an AI
+    assistant (Anthropic), which says so and can pass you to the owner. If you ask to talk, it may ask for your name and phone number; giving
+    them is optional and they are used only so the owner can call you back. Conversations are stored encrypted and deleted
+    within 90 days, or earlier if you ask. Tokens are stored encrypted, data is never sold or shared, and access can
     be revoked at any time. Use of information received from Google APIs adheres to the Google API Services
     User Data Policy, including the Limited Use requirements.
   </p>
